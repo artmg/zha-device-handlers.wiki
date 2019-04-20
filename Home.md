@@ -25,17 +25,33 @@ which makes it much simpler to add, remove and configure devices.
 
 ## Device Renaming
 
-Historically there have been different possible ways to rename Devices provided by ZHA and the Entities behind them. 
+There are several different techniques available to modify the names of 
+Devices provided by ZHA and the Entities behind them. 
 
-1. the `homeassistant:  customize:` node via `customize.yaml`
-2. User name in the ZHA configuration page
-3. via the Entity Registry. 
+1. via the Entity Registry. 
+2. the `homeassistant:  customize:` node via `customize.yaml`
+3. User name in the ZHA configuration page
+
+The Device Management section of the ZHA Configuration page, 
+allows you to choose which device you want to modify, 
+remove, change attributes of or send commands to. 
+If there are several objects of a similar model number, 
+you will see them with the same model name. 
+You can modify any of the devices by setting 
+a User Name in this Device Management section, 
+to easily differentiate between them. 
 
 ### Entity Registry
 
 In some older versions the only way to change name in the Entity Registry 
 was via a _Settings_ cog icon in the top right corner of light devices and zha entities. 
 In more recent versions there is an Entity Registry page in the Configuration section. 
+
+Note that changes via customize.yaml are NOT recorded into the Entity Registry itself, 
+but are applied dynamically when the Entity Registry has Name field is empty. 
+You will see this in effect in the Entity Registry configuration section 
+with the yaml name in Grey _unless_ you have specified a name.
+
 
 
 ## Overrides
