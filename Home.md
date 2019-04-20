@@ -29,7 +29,13 @@ Historically there have been different possible ways to rename Devices provided 
 
 1. the `homeassistant:  customize:` node via `customize.yaml`
 2. User name in the ZHA configuration page
-3. The old Settings icon in the top right corner of light devices and zha entities
+3. via the Entity Registry. 
+
+### Entity Registry
+
+In some older versions the only way to change name in the Entity Registry 
+was via a _Settings_ cog icon in the top right corner of light devices and zha entities. 
+In more recent versions there is an Entity Registry page in the Configuration section. 
 
 
 ## Overrides
