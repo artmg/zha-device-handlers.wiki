@@ -41,6 +41,22 @@ You can modify any of the devices by setting
 a User Name in this Device Management section, 
 to easily differentiate between them. 
 
+If you add several new devices that are all similar models, 
+then you might find your device network easier to manage 
+if you change the entry names from the device model 
+to something more meaningful (e.g. Light-Lounge-Colour-Right). 
+You might also find it easier if you change the name
+in all the following places:
+
+* _User Given Name_ in ZHA as soon as you add the device (then click Reconfigure device)
+* Entity Registry for ZHA object 
+* Entity Registry for actual device object (e.g. light)
+
+If you only have a handful of devices, then this might be overkill. 
+However if you have several rooms and more than a dozen similar devices 
+(very easy with lights) then these few extra steps when you Add Devices 
+might save you pulling out your hair later on. 
+
 ### Entity Registry
 
 In some older versions the only way to change name in the Entity Registry 
