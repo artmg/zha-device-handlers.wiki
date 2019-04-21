@@ -15,6 +15,7 @@ How to get Support
 * Clusters
 * Attributes
 
+see https://www.home-assistant.io/docs/z-wave/devices/ for ideas about what to have in this section
 
 ## Support Suggestions
 
